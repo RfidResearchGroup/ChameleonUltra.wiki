@@ -24,6 +24,7 @@ Great Stuff to do
 ### To-Do
 
 *   **Improve code sanitization** with tools like Coverity and other checkers
+*   **Use GitHub Projects** to break down roadmap tasks
 *   **BLE support in CLI**
 *   **Document SDK modifications**
 *   **Restructure CLI into a library and a CLI**, to enable usage by scripts
