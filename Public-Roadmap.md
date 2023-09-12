@@ -14,11 +14,11 @@ Great Stuff to do
 ### In Progress
 
 *   **User documentation improvements**
-*   **Improve bug reporting** with templates and with better environment information collection in the compilation logs
+*   **Improve bug reporting** ~~with templates and~~ with better environment information collection in the compilation logs
 *   **Firmware updates & compatibility**: Addressing issues related to firmware updates and compatibility, including ultra<>lite handling
 *   **Fine-tune CLI commands tree** for better ease of use and efficiency
 *   **Support for more protocols and card emulations** as listed in the [technical whitepaper](https://github.com/RfidResearchGroup/ChameleonUltra/blob/main/docs/technical_whitepaper.md), probably with priority on NTAG/UL, MFC API, StaticNested & HardNested
-*   **Robust and well documented communication protocol** between firmware and clients, agnostic to host endianness and type sizes.
+*   **Robust and well documented communication protocol** between firmware and clients, agnostic to host endianness and type sizes. cf [PR#147](https://github.com/RfidResearchGroup/ChameleonUltra/pull/147)
 *   **Community contributions & development**: Encouraging and integrating community contributions.
 
 ### To-Do
