@@ -17,7 +17,7 @@ Great Stuff to do
 *   **Improve bug reporting** with templates and with better environment information collection in the compilation logs
 *   **Firmware updates & compatibility**: Addressing issues related to firmware updates and compatibility, including ultra<>lite handling
 *   **Fine-tune CLI commands tree** for better ease of use and efficiency
-*   **Support for more protocols and card emulations** as listed in the [technical whitepaper](https://github.com/RfidResearchGroup/ChameleonUltra/blob/main/docs/technical_whitepaper.md)
+*   **Support for more protocols and card emulations** as listed in the [technical whitepaper](https://github.com/RfidResearchGroup/ChameleonUltra/blob/main/docs/technical_whitepaper.md), probably with priority on NTAG/UL, MFC API, StaticNested & HardNested
 *   **Robust and well documented communication protocol** between firmware and clients, agnostic to host endianness and type sizes.
 *   **Community contributions & development**: Encouraging and integrating community contributions.
 
@@ -27,10 +27,9 @@ Great Stuff to do
 *   **Use GitHub Projects** to break down roadmap tasks
 *   **BLE support in CLI**
 *   **Document SDK modifications**
-*   **Restructure CLI into a library and a CLI**, to enable usage by scripts
+*   **Restructure Python CLI into a library and a CLI**, to enable usage by scripts
 *   **Support more than one device** and enable MitM scenarii
 *   **Improve standalone modes** such as tag copy
-
 
 * * *
 
