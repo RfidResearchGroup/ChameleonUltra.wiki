@@ -15,11 +15,11 @@ Great Stuff to do
 
 *   **User documentation improvements**
 *   **Improve bug reporting** ~~with templates and~~ with better environment information collection in the compilation logs
-*   **Firmware updates & compatibility**: Addressing issues related to firmware updates and compatibility, including ultra<>lite handling
+*   **Firmware updates & compatibility**: Addressing issues related to firmware updates and compatibility, including ultra<>lite handling. ~~First step done with following semver principles.~~
 *   **Fine-tune CLI commands tree** for better ease of use and efficiency
 *   **Support for more protocols and card emulations** as listed in the [technical whitepaper](https://github.com/RfidResearchGroup/ChameleonUltra/blob/main/docs/technical_whitepaper.md), probably with priority on NTAG/UL, MFC API, HardNested
-*   **Robust and well documented communication protocol** between firmware and clients, agnostic to host endianness and type sizes. cf [PR#147](https://github.com/RfidResearchGroup/ChameleonUltra/pull/147)
 *   **Community contributions & development**: Encouraging and integrating community contributions.
+*   **Improve standalone modes** such as tag copy. ~~Done for EM & UID with long press.~~
 
 ### To-Do
 
@@ -29,7 +29,6 @@ Great Stuff to do
 *   **Document SDK modifications**
 *   **Restructure Python CLI into a library and a CLI**, to enable usage by scripts
 *   **Support more than one device** and enable MitM scenarii
-*   **Improve standalone modes** such as tag copy
 
 * * *
 
@@ -38,6 +37,7 @@ Accomplished Stuff
 
 *   _This section will be updated as tasks are completed._
 *   **StaticNested Implemented**
+*   **Robust and well documented communication protocol** between firmware and clients, agnostic to host endianness and type sizes
 
 * * *
 
