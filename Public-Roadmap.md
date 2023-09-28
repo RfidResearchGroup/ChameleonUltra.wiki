@@ -6,11 +6,12 @@ Introduction
 
 The goal of this roadmap is to propose contributors a project's vision and an overview of the functionalities that require attention. If you have an idea for a feature, please refer to the [wishlist](Wishlist).
 
-*Table for future functionality progress*
+Table for future functionality progress
+---------------------------------
 
 |No.|Functionality to achieve| Date | In Progress / Achieved ? | Contributors |
 |:--------------:|:--------------:|:--------:|:------------:|:------------:|
-|1| :--------------:|:--------------:|:--------------:|:--------------:|
+|1| :Adding DESfire Support:|: 28/09/2023:|:In Progress:|:--------------:|
 |2| :--------------:|:--------------:|:--------------:|:--------------:|
 |3| :--------------:|:--------------:|:--------------:|:--------------:|
 |4|:--------------:|:--------------:|:------------:|:------------:|
