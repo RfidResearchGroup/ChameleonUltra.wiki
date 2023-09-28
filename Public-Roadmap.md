@@ -6,6 +6,13 @@ Introduction
 
 The goal of this roadmap is to propose contributors a project's vision and an overview of the functionalities that require attention. If you have an idea for a feature, please refer to the [wishlist](Wishlist).
 
+
+|No.|Functionality to achieve| Date | Achieved ? | Contributors |
+|:--------------:|:--------------:|:--------:|:------------:|:------------:|
+|1| :--------------:|:--------------:|:--------------:|:--------------:|
+|2| :--------------:|:--------------:|:--------------:|:--------------:|
+|3| :--------------:|:--------------:|:--------------:|:--------------:|
+
 * * *
 
 Great Stuff to do
